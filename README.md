@@ -2,7 +2,8 @@
 
 **Course:** YBSB3003 - Programming for Data Science (Istanbul University, MIS)  
 **Student Name & Number:** Umut Korkmaz - `0515230013`  
-**Deployed Streamlit App:** [https://pds-streamlit-0515230013.streamlit.app](https://pds-streamlit-0515230013.streamlit.app) *(Update with exact Streamlit Community Cloud URL after deployment)*
+**GitHub Repository:** [https://github.com/uumutkorkmaz/pds-shipping-classification](https://github.com/uumutkorkmaz/pds-shipping-classification)  
+**Deployed Streamlit App:** [https://pds-shipping-classification.streamlit.app/](https://pds-shipping-classification.streamlit.app/)
 
 ---
 
@@ -35,7 +36,7 @@ Late shipments are a major operational challenge in online retail and logistics,
 ## 3. Repository Structure & Running Locally
 
 ```text
-pds-streamlit-0515230013/
+pds-shipping-classification/
 ├── app.py
 ├── requirements.txt
 ├── README.md
@@ -47,8 +48,8 @@ To run the application locally on your computer:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-github-username>/pds-streamlit-0515230013.git
-   cd pds-streamlit-0515230013
+   git clone https://github.com/uumutkorkmaz/pds-shipping-classification.git
+   cd pds-shipping-classification
    ```
 2. Install the required Python packages:
    ```bash
